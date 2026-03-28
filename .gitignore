@@ -1,0 +1,20 @@
+# Go
+bin/
+pkg/
+*.exe
+*.test
+*.out
+
+# Node
+node_modules/
+dist/
+*.log
+npm-debug.log*
+
+# Docker
+docker-compose.override.yml
+*.env
+
+# Misc
+.DS_Store
+coverage.out

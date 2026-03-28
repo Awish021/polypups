@@ -1,0 +1,7 @@
+FROM golang:1.25-alpine
+
+WORKDIR /workspace
+
+RUN go install github.com/air-verse/air@latest
+
+CMD ["air", "-c", ".air.toml"]
